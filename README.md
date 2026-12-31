@@ -4,6 +4,14 @@ I'm a first-year student at Newton School of Technology, Bengaluru. I like build
 
 [LinkedIn](https://www.linkedin.com/in/sujal-jangde-4439753a6) · [Codeforces](https://codeforces.com/profile/sujaljangde) · [Email](mailto:sujaljangde15@gmail.com)
 
+## The Blacksite
+
+<a href="https://sujaljangde22.github.io/the-blacksite/"><img src="https://raw.githubusercontent.com/sujaljangde22/the-blacksite/main/docs/images/play.gif" width="100%" alt="The Blacksite: the player powers up a loading bay, a drone wakes, and the player slips past behind the shelves"></a>
+
+A sci-fi stealth game set in an underground facility that is short of power. You choose which zones get light. Doors only work in lit zones, but so do most of the drones hunting you.
+
+**[Play it](https://sujaljangde22.github.io/the-blacksite/)** · [Source](https://github.com/sujaljangde22/the-blacksite) · TypeScript, Phaser 3, five rooms, two endings, needs a keyboard
+
 ## Code City
 
 <a href="https://code-city-three.vercel.app/"><img src="https://raw.githubusercontent.com/sujaljangde22/code-city/main/docs/images/flyover.webp" width="100%" alt="A flight over the vuejs/core repository drawn as a 3D city at dusk"></a>
